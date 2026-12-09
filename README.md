@@ -16,6 +16,11 @@ The pipeline decouples statutory norm extraction from temporal-logic compilation
 ## 1. Architecture Overview
 
 ```mermaid
+---
+config:
+  flowchart:
+    rankSpacing: 90
+---
 flowchart TD
     subgraph S1["Stage 1: Statutory Segmentation & Behavioral Profiling"]
         D1["EU Directive 2008/48/EC"] -->|Paragraph Segmentation| D2["directive_chunks.json (77 chunks)"]
