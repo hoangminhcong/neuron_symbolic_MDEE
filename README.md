@@ -259,6 +259,3 @@ LLM_BASE_URL=https://api.groq.com/openai/v1
 .\.venv\Scripts\python.exe paper/generate_springer_lncs_docx.py
 .\.venv\Scripts\python.exe paper/generate_springer_lncs_docx_vi.py
 ```
-#   n e u r o n _ s y m b o l i c _ M D E E 
- 
- 
